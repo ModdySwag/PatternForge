@@ -1,27 +1,4 @@
-Pattern Forge — a Strudel-powered music workstation (single-file web app)
-Copyright (C) 2026 Modtech (a.k.a. Moddy) <modtech@gmail.com>
-Home: https://moddys.net/forge/ · GitHub: https://github.com/ModdySwag
-
-    This program is free software: you can redistribute it and/or modify
-    it under the terms of the GNU Affero General Public License as published
-    by the Free Software Foundation, either version 3 of the License, or
-    (at your option) any later version.
-
-    This program is distributed in the hope that it will be useful,
-    but WITHOUT ANY WARRANTY; without even the implied warranty of
-    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-    GNU Affero General Public License for more details.
-
-    You should have received a copy of the GNU Affero General Public License
-    along with this program.  If not, see <https://www.gnu.org/licenses/>.
-
-Pattern Forge builds on the open-source Strudel engine (AGPL-3.0-or-later,
-copyright Felix Roos, Alex McLean and the Strudel contributors), fetched
-unmodified at runtime — see THIRD-PARTY-NOTICES.md.
-
---------------------------------------------------------------------------------
-
-                    GNU AFFERO GENERAL PUBLIC LICENSE
+GNU AFFERO GENERAL PUBLIC LICENSE
                        Version 3, 19 November 2007
 
  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
