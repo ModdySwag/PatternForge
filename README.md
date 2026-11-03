@@ -1,5 +1,9 @@
 # Pattern Forge — a Strudel-powered music workstation (single-file web app)
 
+[![Licence: AGPL-3.0](https://img.shields.io/badge/licence-AGPL-3.0-0E8C7C?style=flat-square)](LICENSE)
+![Platform: Windows · web](https://img.shields.io/badge/platform-Windows%20%C2%B7%20web-0A7A6C?style=flat-square)
+[![Latest release](https://img.shields.io/github/v/release/ModdySwag/PatternForge?color=FFB86B&label=release&style=flat-square)](https://github.com/ModdySwag/PatternForge/releases)
+
 Full GUI music-generation interface built on the [Strudel](https://strudel.cc) engine
 (TidalCycles pattern language port to JavaScript, AGPL-3.0, codeberg.org/uzu/strudel).
 
@@ -200,7 +204,7 @@ that highlights the selected track's scale and previews notes straight into the 
 
 **Pattern Forge © 2026 Modtech (a.k.a. Moddy)** — modtech@gmail.com · [github.com/ModdySwag](https://github.com/ModdySwag) · [moddys.net](https://moddys.net)
 
-Pattern Forge is free software under the GNU AGPL-3.0-or-later (see `LICENSE`). That is a deliberate choice, not an
+Pattern Forge is free software under the GNU AGPL-3.0-or-later (see `LICENSE` for the licence text and `NOTICE` for the project statement). That is a deliberate choice, not an
 obligation: the project is not a
 fork of Strudel and ships none of its code — the engine is fetched at runtime from `unpkg.com/@strudel/repl@1.3.0`
 and used unmodified through its public API. The licence keeps the whole instrument, including anything built on
