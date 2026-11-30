@@ -11,7 +11,7 @@ Full GUI music-generation interface built on the [Strudel](https://strudel.cc) e
 hand-written HTML/CSS/JS in `src/`, no framework and no bundler beyond its own `build.py`.
 
 - Live app: **https://moddys.net/forge/** (free, in the browser)
-- Windows app: **the 1.0f beta** — download the installer from
+- Windows app: **the 1.0c beta** — download the installer from
   [moddys.net/moddys-downloads.html](https://moddys.net/moddys-downloads.html) or
   [Releases](https://github.com/ModdySwag/PatternForge/releases); each build ships with its
   corresponding source.
@@ -20,8 +20,9 @@ hand-written HTML/CSS/JS in `src/`, no framework and no bundler beyond its own `
 - © 2026 Modtech (Moddy) — free software under the **GNU AGPL-3.0-or-later** licence (see `LICENSE`);
   the Strudel engine it runs is credited in full below and in `THIRD-PARTY-NOTICES.md`.
 
-The engine is loaded from `https://unpkg.com/@strudel/repl@1.3.0`, and it is the only piece of
-third-party *code* the app runs. Everything the instrument is made of is self-contained in
+The engine is served from this site — `vendor/strudel-repl-1.3.0.js`, byte-identical to the pinned
+upstream release (`https://unpkg.com/@strudel/repl@1.3.0`, sha256 in `vendor/README`) — and it is
+the only piece of third-party *code* the app runs. Everything the instrument is made of is self-contained in
 `index.html`; what else comes over the wire at runtime is data and materials: the engine's own
 sample maps (dough-samples, uzu-drumkit, todepond, felixroos soundfonts), the pack store at
 https://moddys.net/packs/, `three@0.147.0` plus three GLB rigs from threejs.org for the dancer, and
@@ -206,8 +207,8 @@ that highlights the selected track's scale and previews notes straight into the 
 
 Pattern Forge is free software under the GNU AGPL-3.0-or-later (see `LICENSE` for the licence text and `NOTICE` for the project statement). That is a deliberate choice, not an
 obligation: the project is not a
-fork of Strudel and ships none of its code — the engine is fetched at runtime from `unpkg.com/@strudel/repl@1.3.0`
-and used unmodified through its public API. The licence keeps the whole instrument, including anything built on
+fork of Strudel and ships none of its own code — the engine is vendored unmodified at
+`vendor/strudel-repl-1.3.0.js` (pinned by sha256 from `unpkg.com/@strudel/repl@1.3.0`) and used through its public API. The licence keeps the whole instrument, including anything built on
 top of it, open in the same spirit as the tools it learned from.
 Nothing third-party is redistributed inside `index.html`; the full fetched-at-runtime and influence list is in
 `THIRD-PARTY-NOTICES.md`.

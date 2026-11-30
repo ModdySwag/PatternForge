@@ -1,16 +1,18 @@
 # Third-party notices — Pattern Forge
 
 Pattern Forge itself — © 2026 Modtech (a.k.a. Moddy), <modtech@gmail.com>, github.com/ModdySwag — is free
-software under the GNU AGPL-3.0-or-later (see LICENSE). It bundles **no third-party code, media or data**:
-the single `index.html` is Pattern Forge's own source, concatenated by `build.py`. Everything
-listed below is either fetched at runtime by the browser, or credited as an influence on original
-code. Nothing here is redistributed inside the artifact.
+software under the GNU AGPL-3.0-or-later (see LICENSE). `index.html` bundles **no third-party code,
+media or data**: it is Pattern Forge's own source, concatenated by `build.py`. One third-party code
+file is served **alongside** it — the Strudel engine, vendored unmodified at
+`vendor/strudel-repl-1.3.0.js` (byte-identical to the pinned upstream release, sha256 recorded in
+`vendor/README`); it is itself AGPL-3.0-or-later and its source is the upstream project. Everything
+else listed below is fetched at runtime by the browser, or credited as an influence on original code.
 
 ## Fetched at runtime (not bundled)
 
 | Component | Where from | Licence / terms |
 |---|---|---|
-| **Strudel** `@strudel/repl@1.3.0` (pinned) | `unpkg.com` | AGPL-3.0-or-later. © Felix Roos, Alex McLean and the Strudel / TidalCycles (uzu) contributors. Loaded unmodified and driven through its own editor API. |
+| **Strudel** `@strudel/repl@1.3.0` (pinned) | **vendored**: `vendor/strudel-repl-1.3.0.js` on this site (upstream: `unpkg.com/@strudel/repl@1.3.0`, source `codeberg.org/uzu/strudel`) | AGPL-3.0-or-later. © Felix Roos, Alex McLean and the Strudel / TidalCycles (uzu) contributors. Redistributed unmodified (sha256 `36dd205a…0b29a`) and driven through its own editor API. |
 | **three.js** `three@0.147.0` (pinned) | `unpkg.com` | MIT. Used by the dancer. |
 | **RobotExpressive.glb** | `threejs.org` | CC0 1.0 — Tomás Laulhé, modifications by Don McCurdy. |
 | **Xbot.glb / Soldier.glb** | `threejs.org` | Adobe Mixamo assets — used under Mixamo's terms, never redistributed here. |
